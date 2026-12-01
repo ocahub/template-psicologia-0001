@@ -1,0 +1,1876 @@
+{
+  "id": "template-psicologia-0001",
+  "name": "Psicologia 0001 · Acolher",
+  "version": "1.0.0",
+  "description": "Clínica de psicologia, cursos para profissionais e saúde mental nas empresas: abertura com cartão e números, serviços com ícones, equipe com CRP, vitrine de sessões e contato com assuntos prontos. Verde-água, areia e Fraunces.",
+  "cover": "preview.png",
+  "screenshot": "preview-full.jpg",
+  "modules": [
+    "sales:CreateProduct"
+  ],
+  "groups": [
+    "Topo",
+    "Loja",
+    "Conteúdo",
+    "Contato"
+  ],
+  "theme": {
+    "palettes": [
+      {
+        "id": "agua",
+        "label": "Verde-água e areia",
+        "primary": "#28655F",
+        "primaryDark": "#21514D",
+        "dark": "#163230",
+        "accent": "#357F77",
+        "soft": "#F0F7F6",
+        "soft2": "#D7EAE7",
+        "bg": "#FAF6F0",
+        "bg2": "#F3E9D9",
+        "warm": "#CC9A5F",
+        "ink": "#0C1F1D",
+        "ink2": "#21514D"
+      },
+      {
+        "id": "azul",
+        "label": "Azul sereno",
+        "primary": "#2B5A86",
+        "primaryDark": "#224870",
+        "dark": "#142C45",
+        "accent": "#3B74A8",
+        "soft": "#EFF5FB",
+        "soft2": "#D6E4F2",
+        "bg": "#F8F6F2",
+        "bg2": "#ECE6DC",
+        "warm": "#D39A6A",
+        "ink": "#0E1C2B",
+        "ink2": "#2C4763"
+      },
+      {
+        "id": "lavanda",
+        "label": "Lavanda e creme",
+        "primary": "#5B4B8A",
+        "primaryDark": "#4A3C73",
+        "dark": "#2A2142",
+        "accent": "#7563A8",
+        "soft": "#F5F2FB",
+        "soft2": "#E3DCF1",
+        "bg": "#FAF7F2",
+        "bg2": "#EFE7DA",
+        "warm": "#D8A27A",
+        "ink": "#1D1730",
+        "ink2": "#4A3F66"
+      },
+      {
+        "id": "terracota",
+        "label": "Terracota e oliva",
+        "primary": "#9A4F34",
+        "primaryDark": "#7F3F29",
+        "dark": "#3A2219",
+        "accent": "#B5623F",
+        "soft": "#FBF3EE",
+        "soft2": "#F0DCCF",
+        "bg": "#F9F5EF",
+        "bg2": "#EEE3D3",
+        "warm": "#8A9A5B",
+        "ink": "#2A1A13",
+        "ink2": "#6A4636"
+      }
+    ],
+    "fonts": [
+      {
+        "id": "fraunces",
+        "label": "Acolhedora (Fraunces + Inter)",
+        "display": "'Fraunces', Georgia, serif",
+        "body": "'Inter', system-ui, sans-serif"
+      },
+      {
+        "id": "lora",
+        "label": "Clássica (Lora + Nunito Sans)",
+        "display": "'Lora', Georgia, serif",
+        "body": "'Nunito Sans', system-ui, sans-serif"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "type": "header",
+      "label": "Cabeçalho",
+      "group": "Global",
+      "global": true,
+      "description": "Marca, menu, conta, sacola e o botão de destaque, numa faixa clara fixa no topo. Aparece em todas as páginas.",
+      "skeleton": [
+        "logo nav button"
+      ],
+      "fields": [
+        {
+          "key": "notice",
+          "label": "Faixa do topo",
+          "type": "area",
+          "optional": true,
+          "help": "Ex.: Atendimento online para todo o Brasil. Vazio: sem faixa."
+        },
+        {
+          "key": "logoImage",
+          "label": "Logotipo (imagem)",
+          "type": "image",
+          "optional": true,
+          "help": "Sem imagem, vale o logotipo da loja; sem ele, um quadrado com a inicial."
+        },
+        {
+          "key": "logo",
+          "label": "Nome da marca",
+          "type": "text",
+          "optional": true,
+          "help": "Vazio: o nome da loja."
+        },
+        {
+          "key": "tagline",
+          "label": "Linha abaixo do nome",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "shopLabel",
+          "label": "Nome da loja no menu",
+          "type": "text",
+          "optional": true,
+          "help": "O link para a loja (/loja). Ex.: Atendimentos, Cursos. Vazio: a loja não entra no menu."
+        },
+        {
+          "key": "button",
+          "label": "Botão de destaque",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "link",
+          "label": "Link do botão",
+          "type": "text",
+          "help": "Ex.: /loja, /contato, /sobre#equipe ou um endereço completo. Vazio: abre o WhatsApp da loja (se houver)."
+        }
+      ]
+    },
+    {
+      "type": "hero",
+      "label": "Abertura com cartão",
+      "group": "Topo",
+      "description": "Selo, título com destaque, texto e dois botões; ao lado, uma foto opcional e o cartão com uma frase e até 3 números.",
+      "skeleton": [
+        "@soft eyebrow title:lg text:2 buttons | quote stats:3"
+      ],
+      "fields": [
+        {
+          "key": "badge",
+          "label": "Selo (acima do título)",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "subtitle",
+          "label": "Texto",
+          "type": "area"
+        },
+        {
+          "key": "button",
+          "label": "Botão principal",
+          "type": "text"
+        },
+        {
+          "key": "link",
+          "label": "Link do botão",
+          "type": "text",
+          "help": "Ex.: /loja, /contato, /sobre#equipe ou um endereço completo. Vazio: abre o WhatsApp da loja (se houver)."
+        },
+        {
+          "key": "button2",
+          "label": "Botão secundário",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "link2",
+          "label": "Link do botão secundário",
+          "type": "text",
+          "help": "Ex.: /loja, /contato, /sobre#equipe ou um endereço completo. Vazio: abre o WhatsApp da loja (se houver)."
+        },
+        {
+          "key": "image",
+          "label": "Foto",
+          "type": "image",
+          "optional": true,
+          "help": "Opcional: aparece acima do cartão. Horizontal (4:3)."
+        },
+        {
+          "key": "imageAlt",
+          "label": "Descrição da foto",
+          "type": "text",
+          "optional": true,
+          "help": "Para leitores de tela e o Google."
+        },
+        {
+          "key": "quote",
+          "label": "Frase do cartão",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "quoteText",
+          "label": "Texto do cartão",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "stats",
+          "label": "Números do cartão",
+          "type": "items",
+          "min": 0,
+          "max": 3,
+          "itemTitle": "value",
+          "fields": [
+            {
+              "key": "value",
+              "label": "Número",
+              "type": "text"
+            },
+            {
+              "key": "label",
+              "label": "Detalhe",
+              "type": "text"
+            }
+          ],
+          "newItem": {
+            "value": "10+",
+            "label": "anos de experiência"
+          }
+        }
+      ]
+    },
+    {
+      "type": "intro",
+      "label": "Topo de página",
+      "group": "Topo",
+      "description": "Topo das páginas internas: chamada, título, texto e botões; centralizado ou com a foto ao lado.",
+      "skeleton": [
+        "@center eyebrow title text:2"
+      ],
+      "fields": [
+        {
+          "key": "eyebrow",
+          "label": "Chamada pequena",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "lead",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "button",
+          "label": "Botão principal",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "link",
+          "label": "Link do botão",
+          "type": "text",
+          "help": "Ex.: /loja, /contato, /sobre#equipe ou um endereço completo. Vazio: abre o WhatsApp da loja (se houver)."
+        },
+        {
+          "key": "button2",
+          "label": "Botão secundário",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "link2",
+          "label": "Link do botão secundário",
+          "type": "text",
+          "help": "Ex.: /loja, /contato, /sobre#equipe ou um endereço completo. Vazio: abre o WhatsApp da loja (se houver)."
+        },
+        {
+          "key": "image",
+          "label": "Foto ao lado",
+          "type": "image",
+          "optional": true,
+          "help": "Sem foto, o topo fica centralizado."
+        },
+        {
+          "key": "imageAlt",
+          "label": "Descrição da foto",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "tone",
+          "label": "Fundo",
+          "type": "select",
+          "options": [
+            {
+              "value": "branco",
+              "label": "Branco"
+            },
+            {
+              "value": "areia",
+              "label": "Areia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cards",
+      "label": "Pilares em cartões",
+      "group": "Conteúdo",
+      "description": "Título, texto e até 6 cartões simples (valores, pilares, diferenciais).",
+      "skeleton": [
+        "eyebrow title text:1",
+        "cards:3"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: servicos) para links como /#servicos."
+        },
+        {
+          "key": "eyebrow",
+          "label": "Chamada pequena",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "subtitle",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "items",
+          "label": "Cartões",
+          "type": "items",
+          "min": 1,
+          "max": 6,
+          "itemTitle": "title",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Título",
+              "type": "text"
+            },
+            {
+              "key": "text",
+              "label": "Texto",
+              "type": "area"
+            }
+          ],
+          "newItem": {
+            "title": "Novo pilar",
+            "text": "Conte em poucas linhas."
+          }
+        },
+        {
+          "key": "tone",
+          "label": "Fundo",
+          "type": "select",
+          "options": [
+            {
+              "value": "branco",
+              "label": "Branco"
+            },
+            {
+              "value": "areia",
+              "label": "Areia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "services",
+      "label": "Serviços com ícone",
+      "group": "Conteúdo",
+      "description": "Título à esquerda, texto curto à direita e uma grade de cartões com ícone, título, texto e link.",
+      "skeleton": [
+        "eyebrow title | text:2",
+        "icons:3"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: servicos) para links como /#servicos."
+        },
+        {
+          "key": "eyebrow",
+          "label": "Chamada pequena",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "subtitle",
+          "label": "Texto ao lado",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "items",
+          "label": "Serviços",
+          "type": "items",
+          "min": 1,
+          "max": 9,
+          "itemTitle": "title",
+          "fields": [
+            {
+              "key": "icon",
+              "label": "Ícone",
+              "type": "select",
+              "options": [
+                {
+                  "value": "coracao",
+                  "label": "Coração (cuidado)"
+                },
+                {
+                  "value": "mente",
+                  "label": "Mente (neuropsicologia)"
+                },
+                {
+                  "value": "conversa",
+                  "label": "Conversa (psicoterapia)"
+                },
+                {
+                  "value": "familia",
+                  "label": "Família"
+                },
+                {
+                  "value": "capelo",
+                  "label": "Capelo (cursos)"
+                },
+                {
+                  "value": "livro",
+                  "label": "Livro (materiais)"
+                },
+                {
+                  "value": "empresa",
+                  "label": "Prédio (empresas)"
+                },
+                {
+                  "value": "escudo",
+                  "label": "Escudo (prevenção)"
+                },
+                {
+                  "value": "maos",
+                  "label": "Mãos (acolhimento)"
+                },
+                {
+                  "value": "balanca",
+                  "label": "Balança (perícia)"
+                },
+                {
+                  "value": "online",
+                  "label": "Tela (online)"
+                },
+                {
+                  "value": "casa",
+                  "label": "Casa (home care)"
+                },
+                {
+                  "value": "agenda",
+                  "label": "Agenda"
+                },
+                {
+                  "value": "folha",
+                  "label": "Folha (bem-estar)"
+                }
+              ]
+            },
+            {
+              "key": "title",
+              "label": "Título",
+              "type": "text"
+            },
+            {
+              "key": "text",
+              "label": "Texto",
+              "type": "area"
+            },
+            {
+              "key": "linkLabel",
+              "label": "Texto do link",
+              "type": "text",
+              "optional": true
+            },
+            {
+              "key": "link",
+              "label": "Link",
+              "type": "text",
+              "help": "Ex.: /loja, /contato, /sobre#equipe ou um endereço completo. Vazio: abre o WhatsApp da loja (se houver)."
+            }
+          ],
+          "newItem": {
+            "icon": "coracao",
+            "title": "Novo serviço",
+            "text": "Conte em poucas linhas.",
+            "linkLabel": "",
+            "link": "/loja"
+          }
+        },
+        {
+          "key": "tone",
+          "label": "Fundo",
+          "type": "select",
+          "options": [
+            {
+              "value": "areia",
+              "label": "Areia"
+            },
+            {
+              "value": "branco",
+              "label": "Branco"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "products",
+      "label": "Vitrine da loja",
+      "group": "Loja",
+      "description": "Os atendimentos, cursos e produtos à venda na loja.",
+      "skeleton": [
+        "@center eyebrow title",
+        "products:3"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: servicos) para links como /#servicos."
+        },
+        {
+          "key": "eyebrow",
+          "label": "Chamada pequena",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "subtitle",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "source",
+          "label": "Quais produtos mostrar",
+          "type": "select",
+          "options": [
+            {
+              "value": "todos",
+              "label": "Todos os produtos"
+            },
+            {
+              "value": "servicos",
+              "label": "Sessões com horário"
+            },
+            {
+              "value": "produtos",
+              "label": "Produtos e cursos (sem horário)"
+            },
+            {
+              "value": "assinaturas",
+              "label": "Assinaturas e planos"
+            }
+          ]
+        },
+        {
+          "key": "count",
+          "label": "Quantidade",
+          "type": "select",
+          "options": [
+            {
+              "value": "3",
+              "label": "3 produtos"
+            },
+            {
+              "value": "4",
+              "label": "4 produtos"
+            },
+            {
+              "value": "6",
+              "label": "6 produtos"
+            },
+            {
+              "value": "8",
+              "label": "8 produtos"
+            }
+          ]
+        },
+        {
+          "key": "layout",
+          "label": "Formato",
+          "type": "select",
+          "options": [
+            {
+              "value": "grade",
+              "label": "Grade"
+            },
+            {
+              "value": "carrossel",
+              "label": "Carrossel (rola para o lado)"
+            }
+          ]
+        },
+        {
+          "key": "button",
+          "label": "Botão para a loja",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "tone",
+          "label": "Fundo",
+          "type": "select",
+          "options": [
+            {
+              "value": "branco",
+              "label": "Branco"
+            },
+            {
+              "value": "areia",
+              "label": "Areia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "purpose",
+      "label": "Missão e visão",
+      "group": "Conteúdo",
+      "description": "Cartões grandes com etiqueta e texto (missão, visão, propósito).",
+      "skeleton": [
+        "@soft cards:2"
+      ],
+      "fields": [
+        {
+          "key": "eyebrow",
+          "label": "Chamada pequena",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é.",
+          "optional": true
+        },
+        {
+          "key": "subtitle",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "items",
+          "label": "Cartões",
+          "type": "items",
+          "min": 1,
+          "max": 3,
+          "itemTitle": "tag",
+          "fields": [
+            {
+              "key": "tag",
+              "label": "Etiqueta",
+              "type": "text"
+            },
+            {
+              "key": "text",
+              "label": "Texto",
+              "type": "area"
+            }
+          ],
+          "newItem": {
+            "tag": "Propósito",
+            "text": "Conte em poucas linhas."
+          }
+        }
+      ]
+    },
+    {
+      "type": "values",
+      "label": "Valores numerados",
+      "group": "Conteúdo",
+      "description": "Título e cartões numerados (01, 02, 03...) com título e texto.",
+      "skeleton": [
+        "eyebrow title",
+        "cards:3"
+      ],
+      "fields": [
+        {
+          "key": "eyebrow",
+          "label": "Chamada pequena",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "subtitle",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "items",
+          "label": "Valores",
+          "type": "items",
+          "min": 1,
+          "max": 9,
+          "itemTitle": "title",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Título",
+              "type": "text"
+            },
+            {
+              "key": "text",
+              "label": "Texto",
+              "type": "area"
+            }
+          ],
+          "newItem": {
+            "title": "Novo valor",
+            "text": "Conte em poucas linhas."
+          }
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "label": "Como funciona",
+      "group": "Conteúdo",
+      "description": "Passos numerados: do primeiro contato ao acompanhamento.",
+      "skeleton": [
+        "@center eyebrow title",
+        "steps:4"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: servicos) para links como /#servicos."
+        },
+        {
+          "key": "eyebrow",
+          "label": "Chamada pequena",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "subtitle",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "items",
+          "label": "Passos",
+          "type": "items",
+          "min": 1,
+          "max": 4,
+          "itemTitle": "title",
+          "fields": [
+            {
+              "key": "title",
+              "label": "Título",
+              "type": "text"
+            },
+            {
+              "key": "text",
+              "label": "Texto",
+              "type": "area"
+            }
+          ],
+          "newItem": {
+            "title": "Novo passo",
+            "text": "O que acontece aqui."
+          }
+        },
+        {
+          "key": "tone",
+          "label": "Fundo",
+          "type": "select",
+          "options": [
+            {
+              "value": "areia",
+              "label": "Areia"
+            },
+            {
+              "value": "branco",
+              "label": "Branco"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "label": "Foto e texto",
+      "group": "Conteúdo",
+      "description": "Uma foto ao lado de chamada, título, texto, destaques com ✓ e botão (quem atende, o consultório, a abordagem).",
+      "skeleton": [
+        "image:tall | eyebrow title text:3 button"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: servicos) para links como /#servicos."
+        },
+        {
+          "key": "image",
+          "label": "Foto (vertical)",
+          "type": "image"
+        },
+        {
+          "key": "imageAlt",
+          "label": "Descrição da foto",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "eyebrow",
+          "label": "Chamada pequena",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area"
+        },
+        {
+          "key": "bullets",
+          "label": "Destaques",
+          "type": "items",
+          "min": 0,
+          "max": 6,
+          "itemTitle": "label",
+          "fields": [
+            {
+              "key": "label",
+              "label": "Destaque",
+              "type": "text"
+            }
+          ],
+          "newItem": {
+            "label": "Novo destaque"
+          }
+        },
+        {
+          "key": "button",
+          "label": "Botão",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "link",
+          "label": "Link do botão",
+          "type": "text",
+          "help": "Ex.: /loja, /contato, /sobre#equipe ou um endereço completo. Vazio: abre o WhatsApp da loja (se houver)."
+        },
+        {
+          "key": "side",
+          "label": "Foto",
+          "type": "select",
+          "options": [
+            {
+              "value": "esquerda",
+              "label": "À esquerda"
+            },
+            {
+              "value": "direita",
+              "label": "À direita"
+            }
+          ]
+        },
+        {
+          "key": "tone",
+          "label": "Fundo",
+          "type": "select",
+          "options": [
+            {
+              "value": "branco",
+              "label": "Branco"
+            },
+            {
+              "value": "areia",
+              "label": "Areia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "team",
+      "label": "Equipe",
+      "group": "Conteúdo",
+      "description": "Os profissionais: foto, nome, especialidade, registro (CRP) e um texto curto. Sem profissionais, a seção não aparece.",
+      "skeleton": [
+        "@center eyebrow title",
+        "cards:4"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: servicos) para links como /#servicos."
+        },
+        {
+          "key": "eyebrow",
+          "label": "Chamada pequena",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "subtitle",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "items",
+          "label": "Profissionais",
+          "type": "items",
+          "min": 0,
+          "max": 12,
+          "itemTitle": "name",
+          "fields": [
+            {
+              "key": "image",
+              "label": "Foto (quadrada)",
+              "type": "image",
+              "optional": true
+            },
+            {
+              "key": "name",
+              "label": "Nome",
+              "type": "text"
+            },
+            {
+              "key": "role",
+              "label": "Especialidade",
+              "type": "text"
+            },
+            {
+              "key": "registry",
+              "label": "Registro profissional",
+              "type": "text",
+              "optional": true,
+              "help": "Ex.: CRP 06/123456."
+            },
+            {
+              "key": "text",
+              "label": "Formação e abordagem",
+              "type": "area",
+              "optional": true
+            }
+          ],
+          "newItem": {
+            "name": "Nome da profissional",
+            "role": "Psicóloga clínica",
+            "registry": "",
+            "text": ""
+          }
+        }
+      ]
+    },
+    {
+      "type": "testimonials",
+      "label": "Depoimentos",
+      "group": "Conteúdo",
+      "description": "Depoimentos de quem foi atendido, sempre com autorização. Sem itens, a seção não aparece.",
+      "skeleton": [
+        "@center title",
+        "quotes:3"
+      ],
+      "fields": [
+        {
+          "key": "eyebrow",
+          "label": "Chamada pequena",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "subtitle",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "items",
+          "label": "Depoimentos",
+          "type": "items",
+          "min": 0,
+          "max": 9,
+          "itemTitle": "name",
+          "fields": [
+            {
+              "key": "quote",
+              "label": "Depoimento",
+              "type": "area"
+            },
+            {
+              "key": "name",
+              "label": "Nome (ou iniciais)",
+              "type": "text"
+            },
+            {
+              "key": "detail",
+              "label": "Detalhe",
+              "type": "text",
+              "optional": true
+            }
+          ],
+          "newItem": {
+            "quote": "Escreva o depoimento.",
+            "name": "M. S.",
+            "detail": ""
+          }
+        }
+      ]
+    },
+    {
+      "type": "band",
+      "label": "Faixa escura",
+      "group": "Contato",
+      "description": "Uma faixa de largura total na cor escura da marca: título, texto e botão.",
+      "skeleton": [
+        "@dark @center title text:2 button"
+      ],
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "button",
+          "label": "Botão",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "link",
+          "label": "Link do botão",
+          "type": "text",
+          "help": "Ex.: /loja, /contato, /sobre#equipe ou um endereço completo. Vazio: abre o WhatsApp da loja (se houver)."
+        }
+      ]
+    },
+    {
+      "type": "faq",
+      "label": "Perguntas frequentes",
+      "group": "Contato",
+      "description": "Título e convite para o WhatsApp à esquerda; as perguntas à direita.",
+      "skeleton": [
+        "eyebrow title text | faq:4"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: servicos) para links como /#servicos."
+        },
+        {
+          "key": "eyebrow",
+          "label": "Chamada pequena",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "whatsapp",
+          "label": "Convite para o WhatsApp",
+          "type": "text",
+          "optional": true,
+          "help": "Ex.: Ficou alguma dúvida? Fale com a gente. Só aparece se a loja tiver WhatsApp."
+        },
+        {
+          "key": "items",
+          "label": "Perguntas",
+          "type": "items",
+          "min": 1,
+          "max": 12,
+          "itemTitle": "q",
+          "fields": [
+            {
+              "key": "q",
+              "label": "Pergunta",
+              "type": "text"
+            },
+            {
+              "key": "a",
+              "label": "Resposta",
+              "type": "area"
+            }
+          ],
+          "newItem": {
+            "q": "Nova pergunta?",
+            "a": "A resposta."
+          }
+        },
+        {
+          "key": "tone",
+          "label": "Fundo",
+          "type": "select",
+          "options": [
+            {
+              "value": "branco",
+              "label": "Branco"
+            },
+            {
+              "value": "areia",
+              "label": "Areia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "contact",
+      "label": "Contato",
+      "group": "Contato",
+      "description": "E-mail, WhatsApp, Instagram e endereço (dos Contatos do site), como atende, um aviso e o WhatsApp com assuntos prontos.",
+      "skeleton": [
+        "eyebrow title text chips:3 | form"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: servicos) para links como /#servicos."
+        },
+        {
+          "key": "eyebrow",
+          "label": "Chamada pequena",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "modes",
+          "label": "Como atende",
+          "type": "text",
+          "optional": true,
+          "help": "Ex.: Presencial, online e home care."
+        },
+        {
+          "key": "hours",
+          "label": "Horário",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "noteTitle",
+          "label": "Destaque do aviso",
+          "type": "text",
+          "optional": true,
+          "help": "Ex.: Empresas:"
+        },
+        {
+          "key": "note",
+          "label": "Aviso",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "boxTitle",
+          "label": "Título dos assuntos",
+          "type": "text"
+        },
+        {
+          "key": "topics",
+          "label": "Assuntos do WhatsApp",
+          "type": "items",
+          "min": 0,
+          "max": 8,
+          "itemTitle": "label",
+          "fields": [
+            {
+              "key": "label",
+              "label": "Assunto",
+              "type": "text"
+            },
+            {
+              "key": "message",
+              "label": "Mensagem pronta",
+              "type": "text"
+            }
+          ],
+          "newItem": {
+            "label": "Novo assunto",
+            "message": "Olá! Vim pelo site."
+          }
+        },
+        {
+          "key": "button",
+          "label": "Botão do WhatsApp",
+          "type": "text"
+        },
+        {
+          "key": "privacy",
+          "label": "Frase sobre sigilo",
+          "type": "text",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "label": "Chamada final",
+      "group": "Contato",
+      "description": "Caixa arredondada na cor da marca: título, texto e até dois botões.",
+      "skeleton": [
+        "@dark @center title text:1 buttons"
+      ],
+      "fields": [
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é."
+        },
+        {
+          "key": "text",
+          "label": "Texto",
+          "type": "area",
+          "optional": true
+        },
+        {
+          "key": "button",
+          "label": "Botão principal",
+          "type": "text"
+        },
+        {
+          "key": "link",
+          "label": "Link do botão",
+          "type": "text",
+          "help": "Ex.: /loja, /contato, /sobre#equipe ou um endereço completo. Vazio: abre o WhatsApp da loja (se houver)."
+        },
+        {
+          "key": "button2",
+          "label": "Botão secundário",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "link2",
+          "label": "Link do botão secundário",
+          "type": "text",
+          "help": "Ex.: /loja, /contato, /sobre#equipe ou um endereço completo. Vazio: abre o WhatsApp da loja (se houver)."
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "label": "Texto",
+      "group": "Conteúdo",
+      "description": "Título e parágrafos numa coluna de leitura.",
+      "skeleton": [
+        "@center title text:6"
+      ],
+      "fields": [
+        {
+          "key": "anchor",
+          "label": "Âncora",
+          "type": "text",
+          "optional": true,
+          "help": "Um nome sem espaços (ex.: servicos) para links como /#servicos."
+        },
+        {
+          "key": "title",
+          "label": "Título",
+          "type": "text",
+          "help": "Entre *asteriscos* sai na cor de destaque. Ex.: Cuidar da mente é *fortalecer* quem você é.",
+          "optional": true
+        },
+        {
+          "key": "body",
+          "label": "Texto",
+          "type": "area"
+        },
+        {
+          "key": "tone",
+          "label": "Fundo",
+          "type": "select",
+          "options": [
+            {
+              "value": "branco",
+              "label": "Branco"
+            },
+            {
+              "value": "areia",
+              "label": "Areia"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "footer",
+      "label": "Rodapé",
+      "group": "Global",
+      "global": true,
+      "description": "A marca e um texto, o menu, os contatos (dos Contatos do site), a linha final e o botão flutuante do WhatsApp. Aparece em todas as páginas.",
+      "skeleton": [
+        "@dark text:2 links:2 links:2"
+      ],
+      "fields": [
+        {
+          "key": "about",
+          "label": "Texto sobre a marca",
+          "type": "area"
+        },
+        {
+          "key": "navTitle",
+          "label": "Título do menu",
+          "type": "text"
+        },
+        {
+          "key": "contactTitle",
+          "label": "Título dos contatos",
+          "type": "text"
+        },
+        {
+          "key": "hours",
+          "label": "Como atende",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "note",
+          "label": "Linha final",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "floating",
+          "label": "Botão flutuante do WhatsApp",
+          "type": "select",
+          "options": [
+            {
+              "value": "sim",
+              "label": "Mostrar (se a loja tiver WhatsApp)"
+            },
+            {
+              "value": "nao",
+              "label": "Esconder"
+            }
+          ]
+        },
+        {
+          "key": "floatingLabel",
+          "label": "Texto do botão flutuante",
+          "type": "text",
+          "optional": true
+        },
+        {
+          "key": "floatingMessage",
+          "label": "Mensagem pronta do botão flutuante",
+          "type": "text",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "sectionDefaults": {
+    "header": {
+      "notice": "",
+      "logoImage": "",
+      "logo": "",
+      "tagline": "Psicologia e saúde mental",
+      "shopLabel": "Atendimentos",
+      "button": "Agendar conversa",
+      "link": "/contato"
+    },
+    "hero": {
+      "badge": "Psicologia baseada em evidências",
+      "title": "Cuidar da mente é cuidar de *quem você é*.",
+      "subtitle": "Psicoterapia para todas as idades, cursos para profissionais e saúde mental nas empresas, com ética, acolhimento e ciência.",
+      "button": "Agendar uma conversa",
+      "link": "/contato",
+      "button2": "Conheça a clínica",
+      "link2": "/sobre",
+      "image": "",
+      "imageAlt": "",
+      "quote": "“Saúde mental vai além de tratar: é prevenir e fortalecer.”",
+      "quoteText": "Um espaço seguro para falar, entender o que sente e encontrar novos caminhos.",
+      "stats": [
+        {
+          "value": "3",
+          "label": "Modalidades: presencial, online e domiciliar"
+        },
+        {
+          "value": "Todas",
+          "label": "as idades: crianças, adultos e idosos"
+        },
+        {
+          "value": "100%",
+          "label": "Sigilo e ética profissional"
+        }
+      ]
+    },
+    "intro": {
+      "eyebrow": "Sobre nós",
+      "title": "Conhecimento em Psicologia, *acessível e humano*",
+      "lead": "Conte aqui quem vocês são, como nasceu o trabalho e o que move a equipe.",
+      "button": "",
+      "link": "",
+      "button2": "",
+      "link2": "",
+      "image": "",
+      "imageAlt": "",
+      "tone": "branco"
+    },
+    "cards": {
+      "anchor": "",
+      "eyebrow": "",
+      "title": "Uma base sólida em cada atendimento",
+      "subtitle": "Os valores que guiam a clínica, os cursos e o trabalho com empresas.",
+      "items": [
+        {
+          "title": "Ética e ciência",
+          "text": "Respeito ao Código de Ética Profissional e práticas fundamentadas nas evidências mais recentes da Psicologia."
+        },
+        {
+          "title": "Prevenção",
+          "text": "Cuidar antes de adoecer: orientação, acompanhamento e ambientes de trabalho mais saudáveis."
+        },
+        {
+          "title": "Acolhimento",
+          "text": "Espaços seguros, físicos e emocionais, com respeito à história e ao tempo de cada pessoa."
+        }
+      ],
+      "tone": "branco"
+    },
+    "services": {
+      "anchor": "servicos",
+      "eyebrow": "O que fazemos",
+      "title": "Cuidado para pessoas, *famílias e empresas*",
+      "subtitle": "Do atendimento individual à saúde mental no trabalho, com uma equipe especializada.",
+      "items": [
+        {
+          "icon": "conversa",
+          "title": "Psicoterapia",
+          "text": "Atendimento para crianças, adolescentes, adultos e idosos, presencial ou online.",
+          "linkLabel": "Agendar sessão",
+          "link": "/loja"
+        },
+        {
+          "icon": "mente",
+          "title": "Avaliação neuropsicológica",
+          "text": "Investigação de atenção, memória e aprendizagem, com laudo e devolutiva.",
+          "linkLabel": "",
+          "link": "/contato"
+        },
+        {
+          "icon": "capelo",
+          "title": "Cursos e supervisão",
+          "text": "Formação prática para psicólogos: clínica, ética e técnicas de intervenção, com certificado.",
+          "linkLabel": "",
+          "link": "/loja"
+        },
+        {
+          "icon": "empresa",
+          "title": "Saúde mental nas empresas",
+          "text": "Plantão psicológico, gestão de riscos psicossociais (NR-1) e palestras para equipes.",
+          "linkLabel": "",
+          "link": "/contato"
+        },
+        {
+          "icon": "familia",
+          "title": "Orientação familiar",
+          "text": "Apoio a pais e cuidadores nos desafios do desenvolvimento e da convivência.",
+          "linkLabel": "",
+          "link": "/contato"
+        },
+        {
+          "icon": "maos",
+          "title": "Cuidado inclusivo",
+          "text": "Treinamento de cuidadores e equipes para um cuidado humanizado e com autonomia.",
+          "linkLabel": "",
+          "link": "/contato"
+        }
+      ],
+      "tone": "areia"
+    },
+    "products": {
+      "anchor": "atendimentos",
+      "eyebrow": "Agende pelo site",
+      "title": "Sessões e cursos",
+      "subtitle": "Escolha o atendimento, o horário e pague com segurança.",
+      "source": "todos",
+      "count": "3",
+      "layout": "grade",
+      "button": "Ver todos os atendimentos",
+      "tone": "branco"
+    },
+    "purpose": {
+      "eyebrow": "",
+      "title": "",
+      "subtitle": "",
+      "items": [
+        {
+          "tag": "Missão",
+          "text": "Conte aqui a missão: o que vocês fazem, para quem e por quê."
+        },
+        {
+          "tag": "Visão",
+          "text": "Conte aqui a visão: onde querem chegar e como querem ser reconhecidos."
+        }
+      ]
+    },
+    "values": {
+      "eyebrow": "Nossos valores",
+      "title": "O que sustenta *cada decisão*",
+      "subtitle": "",
+      "items": [
+        {
+          "title": "Ética",
+          "text": "Respeito ao Código de Ética Profissional e aos Direitos Humanos em cada atendimento."
+        },
+        {
+          "title": "Qualidade",
+          "text": "Profissionais em formação contínua e práticas baseadas em evidências."
+        },
+        {
+          "title": "Acolhimento",
+          "text": "Cada pessoa é ouvida com respeito à sua história e ao seu tempo."
+        }
+      ]
+    },
+    "steps": {
+      "anchor": "como-funciona",
+      "eyebrow": "Como funciona",
+      "title": "Do primeiro contato ao *acompanhamento*",
+      "subtitle": "",
+      "items": [
+        {
+          "title": "Escolha o atendimento",
+          "text": "Veja as sessões disponíveis e escolha a modalidade: presencial ou online."
+        },
+        {
+          "title": "Agende o horário",
+          "text": "Escolha um horário livre na agenda e faça o pagamento pelo site."
+        },
+        {
+          "title": "Primeira conversa",
+          "text": "Entendemos o que você procura e combinamos juntos o caminho."
+        },
+        {
+          "title": "Acompanhamento",
+          "text": "Sessões regulares, com sigilo e um plano que respeita o seu ritmo."
+        }
+      ],
+      "tone": "areia"
+    },
+    "about": {
+      "anchor": "",
+      "image": "/_template/img/consultorio.svg",
+      "imageAlt": "",
+      "eyebrow": "Quem atende",
+      "title": "Uma equipe que *escuta*",
+      "text": "Conte aqui a formação da equipe, a abordagem e o jeito de atender.",
+      "bullets": [
+        {
+          "label": "Atendimento presencial e online"
+        },
+        {
+          "label": "Profissionais com registro ativo no conselho"
+        }
+      ],
+      "button": "",
+      "link": "/contato",
+      "side": "esquerda",
+      "tone": "branco"
+    },
+    "team": {
+      "anchor": "equipe",
+      "eyebrow": "Equipe",
+      "title": "Quem cuida de você",
+      "subtitle": "",
+      "items": []
+    },
+    "testimonials": {
+      "eyebrow": "Depoimentos",
+      "title": "O que dizem sobre nós",
+      "subtitle": "",
+      "items": []
+    },
+    "band": {
+      "title": "Mais do que atender: *capacitar, prevenir e fortalecer*",
+      "text": "Soluções para profissionais, empresas e famílias, com uma equipe especializada.",
+      "button": "Fale com a nossa equipe",
+      "link": "/contato"
+    },
+    "faq": {
+      "anchor": "perguntas",
+      "eyebrow": "Dúvidas",
+      "title": "Perguntas frequentes",
+      "text": "",
+      "whatsapp": "Ficou alguma dúvida? Fale com a gente",
+      "items": [
+        {
+          "q": "Como funciona a sessão online?",
+          "a": "Por videochamada, numa plataforma segura. Você recebe o link depois de agendar e pagar."
+        },
+        {
+          "q": "Quanto tempo dura cada sessão?",
+          "a": "Cerca de 50 minutos. A frequência é combinada na primeira conversa."
+        },
+        {
+          "q": "Posso pedir reembolso ao convênio?",
+          "a": "Sim: emitimos recibo ou nota fiscal para você pedir o reembolso ao seu plano de saúde."
+        },
+        {
+          "q": "Preciso remarcar. E agora?",
+          "a": "Avise com pelo menos 24 horas de antecedência e combinamos um novo horário."
+        }
+      ],
+      "tone": "branco"
+    },
+    "contact": {
+      "anchor": "contato",
+      "eyebrow": "Contato",
+      "title": "Vamos conversar sobre o *seu cuidado*",
+      "text": "Seja para um atendimento, um curso ou um programa de saúde mental na sua empresa, a equipe está pronta para acolher você.",
+      "modes": "Presencial, online e domiciliar",
+      "hours": "",
+      "noteTitle": "Empresas:",
+      "note": "plantão psicológico e assessoria em riscos psicossociais (NR-1) para reduzir afastamentos e cuidar das equipes.",
+      "boxTitle": "Sobre o que você quer conversar?",
+      "topics": [
+        {
+          "label": "Psicoterapia (presencial ou online)",
+          "message": "Olá! Quero saber sobre psicoterapia."
+        },
+        {
+          "label": "Cursos e supervisão",
+          "message": "Olá! Quero saber sobre os cursos e a supervisão clínica."
+        },
+        {
+          "label": "Saúde mental na empresa (NR-1)",
+          "message": "Olá! Quero saber sobre saúde mental para a minha empresa."
+        },
+        {
+          "label": "Avaliação neuropsicológica",
+          "message": "Olá! Quero saber sobre avaliação neuropsicológica."
+        }
+      ],
+      "button": "Conversar no WhatsApp",
+      "privacy": "Suas informações são tratadas com sigilo e respeito ao Código de Ética Profissional."
+    },
+    "cta": {
+      "title": "Pronto para dar o *primeiro passo*?",
+      "text": "Conte com uma equipe ética, acolhedora e baseada em evidências.",
+      "button": "Agendar uma conversa",
+      "link": "/contato",
+      "button2": "",
+      "link2": ""
+    },
+    "text": {
+      "anchor": "",
+      "title": "Título",
+      "body": "Escreva aqui.",
+      "tone": "branco"
+    },
+    "footer": {
+      "about": "Psicologia com ética e ciência: da clínica à saúde mental nas empresas.",
+      "navTitle": "Navegação",
+      "contactTitle": "Contato",
+      "hours": "Atendimento presencial e online",
+      "note": "Práticas baseadas em evidências",
+      "floating": "sim",
+      "floatingLabel": "Fale no WhatsApp",
+      "floatingMessage": "Olá! Vim pelo site e quero saber mais."
+    }
+  },
+  "defaults": {
+    "theme": {
+      "palette": "agua",
+      "fonts": "fraunces"
+    },
+    "pages": [
+      {
+        "title": "Início",
+        "slug": "/",
+        "menu": false,
+        "seoTitle": "",
+        "seoDescription": "",
+        "sections": [
+          "hero",
+          "cards",
+          "services",
+          "products",
+          "steps",
+          "faq",
+          "cta"
+        ]
+      },
+      {
+        "title": "Sobre",
+        "slug": "/sobre",
+        "menu": true,
+        "seoTitle": "",
+        "seoDescription": "",
+        "sections": [
+          "intro",
+          "purpose",
+          "values",
+          "about",
+          "band"
+        ]
+      },
+      {
+        "title": "Contato",
+        "slug": "/contato",
+        "menu": true,
+        "seoTitle": "",
+        "seoDescription": "",
+        "sections": [
+          "contact",
+          {
+            "type": "faq",
+            "props": {
+              "tone": "areia"
+            }
+          }
+        ]
+      }
+    ],
+    "newPage": [
+      "intro",
+      "text",
+      "cta"
+    ]
+  },
+  "variableKeys": [
+    "empresa",
+    "whatsapp",
+    "telefone",
+    "email",
+    "endereco",
+    "registro",
+    "instagram"
+  ],
+  "variables": "Os textos aceitam {empresa}, {whatsapp}, {telefone}, {email}, {endereco}, {registro} e {instagram}: o site mostra os contatos de Loja › Dados da loja › Contatos do site. Nos títulos, o que estiver entre *asteriscos* sai na cor de destaque."
+}
