@@ -14,6 +14,7 @@
     "Conteúdo",
     "Contato"
   ],
+  "email": {"layout": "CLASSICO", "header": "primary", "page": "bg", "accent": "primary", "ink": "ink"},
   "theme": {
     "palettes": [
       {
